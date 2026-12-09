@@ -1,0 +1,2432 @@
+/* =========================================
+   MATHLABOR - BOOST
+   02 - Largura da página inicial
+   ========================================= */
+
+#page-site-index .main-inner {
+    max-width: 1300px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+#page-site-index #region-main {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+/* =========================================
+   MATHLABOR - BOOST
+   03 - Banner institucional
+   Revisão 02
+   ========================================= */
+
+/* Contêiner principal do banner */
+#page-site-index .sitetopic #section-1,
+#page-site-index .sitetopic #section-1 .section-item {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Cabeçalho vazio da seção */
+#page-site-index:not(.editing)
+#section-1 .course-section-header {
+    display: none !important;
+}
+
+/* Conteúdo interno */
+#page-site-index #section-1 .content,
+#page-site-index #section-1 .course-content-item-content,
+#page-site-index #section-1 .summary {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Parágrafos */
+#page-site-index #section-1 .summary p {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Imagem do banner */
+#page-site-index #section-1 .summary img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1300px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 8px !important;
+}
+
+/* Espaçamento após o banner */
+#page-site-index .sitetopic {
+    margin-bottom: 20px !important;
+}
+/* =========================================
+   MATHLABOR - BOOST
+   04 - Compactação da página inicial
+   ========================================= */
+
+/* Espaçamento superior */
+#page-site-index .main-inner {
+    padding-top: 15px !important;
+    margin-top: 0 !important;
+}
+
+/* Cabeçalho da página */
+#page-site-index #page-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 5px !important;
+}
+
+/* Menu secundário */
+#page-site-index .secondary-navigation {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin-bottom: 10px !important;
+}
+
+/* Área principal */
+#page-site-index #page-content {
+    padding-top: 0 !important;
+}
+
+/* Seção do banner */
+#page-site-index .sitetopic {
+    padding: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 15px !important;
+}
+
+/* Categorias de cursos */
+#page-site-index #frontpage-category-names {
+    padding-top: 0 !important;
+    margin-top: 15px !important;
+}
+/* =========================================
+   MATHLABOR - BOOST
+   05 - Tipografia personalizada
+   ========================================= */
+
+/* Tipografia geral */
+
+body,
+body.ev-learning,
+body#page-site-index,
+body#page-course-view-topics {
+    font-family: 'IBM Plex Sans Condensed',
+                 sans-serif !important;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Títulos e cabeçalhos */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Barlow Semi Condensed',
+                 sans-serif !important;
+    font-weight: 500 !important;
+    color: #123B5D;
+}
+
+/* Dimensões dos títulos */
+
+h1 { font-size: 28px; }
+h2 { font-size: 26px; }
+h3 { font-size: 24px; }
+h4 { font-size: 22px; }
+h5 { font-size: 20px; }
+h6 { font-size: 18px; }
+
+/* Menu principal */
+
+.navbar .nav-link {
+    font-family: 'IBM Plex Sans Condensed',
+                 sans-serif !important;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Título da página inicial */
+
+#page-site-index #page-header h1 {
+    color: #123B5D !important;
+}
+
+/* Título das categorias */
+
+#page-site-index #frontpage-category-names h2 {
+    color: #F47721 !important;
+}
+
+/* Negrito nos textos */
+
+b, strong {
+    font-weight: 400;
+}
+/* MathLabor - Espessura dos nomes das categorias */
+
+#frontpage-category-names .categoryname,
+#frontpage-category-names .categoryname a {
+    font-weight: 400 !important;
+}
+/* =========================================
+   LABORATÓRIOS - CARDS DA PÁGINA INICIAL
+   ========================================= */
+
+.laboratorios {
+    width: 100%;
+    max-width: 1300px;
+    margin: 20px auto 30px;
+}
+
+.laboratorios-titulo {
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #F47721;
+    margin-bottom: 20px;
+}
+
+.laboratorios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.laboratorio-card {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.laboratorio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.22);
+}
+
+.laboratorio-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    margin: 0;
+}
+
+.laboratorio-card a {
+    display: block;
+    text-decoration: none;
+}
+
+.laboratorio-card p {
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 400;
+    color: #123B5D;
+}
+
+/* TABLETS */
+
+@media (max-width: 992px) {
+    .laboratorios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 576px) {
+    .laboratorios-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* IMAGENS DOS CARDS DOS LABORATÓRIOS */
+
+.laboratorio-card {
+    padding: 0 !important;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.laboratorio-card p {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.laboratorio-card img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* Efeito de elevação e sombreamento */
+
+.laboratorio-card {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.laboratorio-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+/* IDENTIFICACAO DOS LABORATORIOS */
+
+.laboratorio-card img {
+    border-radius: 0 !important;
+    display: block !important;
+}
+
+.laboratorio-card .laboratorio-nome,
+.laboratorio-card .laboratorio-disciplina {
+    background-color: #123B5D !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    font-family: 'Barlow Semi Condensed', sans-serif !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+}
+
+.laboratorio-card .laboratorio-nome {
+    font-size: 24px !important;
+    font-weight: 500 !important;
+    padding: 10px 0 2px !important;
+}
+
+.laboratorio-card .laboratorio-disciplina {
+    font-size: 18px !important;
+    font-weight: 400 !important;
+    padding: 2px 0 12px !important;
+}
+
+/* ==================================================
+   LABORATÓRIOS — IDENTIDADE CROMÁTICA
+   ================================================== */
+
+.laboratorio-card.mathlabor {
+    --laboratorio-cor: #123B5D;
+}
+
+.laboratorio-card.physlabor {
+    --laboratorio-cor: #176B87;
+}
+
+.laboratorio-card.chemlabor {
+    --laboratorio-cor: #287A50;
+}
+
+.laboratorio-card.astrolabor {
+    --laboratorio-cor: #52347D;
+}
+
+.laboratorio-card.sciencelabor {
+    --laboratorio-cor: #367B80;
+}
+
+.laboratorio-card.techlabor {
+    --laboratorio-cor: #C65C20;
+}
+
+/* Aplicação das cores nas faixas inferiores */
+
+.laboratorio-card .laboratorio-nome,
+.laboratorio-card .laboratorio-disciplina {
+    background-color: var(--laboratorio-cor, #123B5D) !important;
+    color: #FFFFFF !important;
+}
+
+/* ==================================================
+   LABORATÓRIOS — INTERAÇÃO DOS CARDS
+   ================================================== */
+
+/* Comportamento normal */
+
+a.laboratorio-card {
+    display: block;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+/* Interação com o mouse */
+
+@media (hover: hover) {
+    a.laboratorio-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.20);
+        text-decoration: none !important;
+    }
+}
+
+/* Efeito ao clicar */
+
+a.laboratorio-card:active {
+    transform: translateY(-2px);
+}
+
+/* Acessibilidade — navegação pelo teclado */
+
+a.laboratorio-card:focus-visible {
+    outline: 3px solid var(--laboratorio-cor, #123B5D);
+    outline-offset: 4px;
+}
+
+/* Preservação dos textos */
+
+a.laboratorio-card .laboratorio-nome,
+a.laboratorio-card .laboratorio-disciplina {
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+}
+
+/* Acessibilidade — movimento reduzido */
+
+@media (prefers-reduced-motion: reduce) {
+    a.laboratorio-card {
+        transition: none;
+    }
+
+    a.laboratorio-card:hover,
+    a.laboratorio-card:active {
+        transform: none;
+    }
+}
+/* ==================================================
+   PÁGINAS INTERNAS DOS LABORATÓRIOS
+   01 - LARGURA E CENTRALIZAÇÃO
+   ================================================== */
+
+#page-course-index-category #page.drawers
+.main-inner {
+    width: 95% !important;
+    max-width: 1300px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+/* ==================================================
+   BARRA DE NAVEGAÇÃO SUPERIOR
+   LARGURA E CENTRALIZAÇÃO
+   ================================================== */
+
+.navbar.fixed-top > .container-fluid {
+    width: 95% !important;
+    max-width: 1300px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+/* ==========================================
+   LABORATÓRIOS — AJUSTE DE ESPAÇAMENTOS
+   ========================================== */
+
+/* Aproximação entre banner e laboratórios */
+.laboratorios {
+    margin-top: 8px !important;
+    padding-top: 8px !important;
+}
+
+/* Espaçamento do título */
+.laboratorios-titulo {
+    margin-top: 0 !important;
+    margin-bottom: 24px !important;
+}
+
+/* Espaçamento entre os cards */
+.laboratorios-grid {
+    column-gap: 48px !important;
+    row-gap: 40px !important;
+}
+
+/* Ajustes para tablets */
+@media (max-width: 991px) {
+    .laboratorios-grid {
+        column-gap: 28px !important;
+        row-gap: 28px !important;
+    }
+}
+
+/* Ajustes para celulares */
+@media (max-width: 576px) {
+    .laboratorios {
+        margin-top: 8px !important;
+        padding-top: 8px !important;
+    }
+
+    .laboratorios-grid {
+        gap: 20px !important;
+    }
+
+    .laboratorios-titulo {
+        margin-bottom: 20px !important;
+    }
+}
+/* ==========================================
+   PÁGINA INICIAL — ESPAÇAMENTO SUPERIOR
+   ========================================== */
+
+#page-site-index .course-section .section-item
+.course-content-item-content .section-content-inner {
+    padding-top: 0 !important;
+}
+/* ==========================================
+   LABORATÓRIOS — OCULTAR TÍTULO REDUNDANTE
+   ========================================== */
+
+#page-course-index-category #page-header h1 {
+    display: none !important;
+}
+/* ==========================================
+   LABORATÓRIOS — OCULTAR MENU SECUNDÁRIO
+   ========================================== */
+
+#page-course-index-category .secondary-navigation {
+    display: none !important;
+}
+/* ==========================================
+   KNOWLABOR - GRADE DE NÍVEIS DE APRENDIZAGEM
+   ========================================== */
+
+/* Contêiner dos distintivos */
+.mathlabor .laboratorio-niveis {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px 20px;
+    max-width: 1000px;
+    margin: 25px auto 30px;
+    padding: 10px 0;
+    align-items: center;
+}
+
+/* Distintivo individual */
+.mathlabor .laboratorio-nivel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    min-width: 0;
+    transition: transform 0.25s ease;
+}
+
+/* Padronização das imagens */
+.mathlabor .laboratorio-nivel img {
+    display: block;
+    width: auto;
+    height: 240px;
+    max-width: 100%;
+    object-fit: contain;
+    transition: filter 0.25s ease;
+}
+
+/* Efeito ao passar o mouse */
+.mathlabor .laboratorio-nivel:hover {
+    transform: translateY(-5px) scale(1.04);
+}
+
+/* Sombra durante a interação */
+.mathlabor .laboratorio-nivel:hover img {
+    filter: drop-shadow(0 6px 6px rgba(0,0,0,0.18));
+}
+
+/* Tablets */
+@media (max-width: 991px) {
+    .mathlabor .laboratorio-niveis {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .mathlabor .laboratorio-nivel img {
+        height: 190px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 767px) {
+    .mathlabor .laboratorio-niveis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 15px;
+    }
+
+    .mathlabor .laboratorio-nivel img {
+        height: 210px;
+    }
+}
+/* ==========================================
+   MATHLABOR - OCULTAR LISTAGEM REDUNDANTE
+   Categoria principal: ID = 1
+   ========================================== */
+
+body#page-course-index-category.category-1
+.course_category_tree {
+    display: none !important;
+}
+/* ==========================================
+   MATHLABOR - PÁGINAS INTERNAS DOS NÍVEIS
+   Aplicável aos dez níveis de aprendizagem
+   ========================================== */
+
+/* Contêiner principal */
+.mathlabor-pagina-nivel {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho horizontal */
+.mathlabor-pagina-nivel .nivel-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 0 25px;
+}
+
+/* Distintivo */
+.mathlabor-pagina-nivel .nivel-distintivo {
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.mathlabor-pagina-nivel .nivel-distintivo img {
+    display: block;
+    height: 180px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Apresentação pedagógica */
+.mathlabor-pagina-nivel .nivel-apresentacao {
+    flex: 1;
+}
+
+.mathlabor-pagina-nivel .nivel-apresentacao h2 {
+    color: #123e59;
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+
+.mathlabor-pagina-nivel .nivel-apresentacao h4 {
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.mathlabor-pagina-nivel .nivel-apresentacao p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Link de retorno */
+.mathlabor-pagina-nivel .nivel-retorno {
+    font-size: 14px;
+    color: #17455d;
+    text-decoration: none;
+}
+
+.mathlabor-pagina-nivel .nivel-retorno:hover {
+    text-decoration: underline;
+}
+
+/* Trilha de aprendizagem */
+.mathlabor-pagina-nivel .nivel-trilha {
+    border-top: 1px solid rgba(128,128,128,0.25);
+    padding-top: 20px;
+    margin-top: 5px;
+}
+
+.mathlabor-pagina-nivel .nivel-trilha h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 767px) {
+
+    .mathlabor-pagina-nivel .nivel-cabecalho {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .mathlabor-pagina-nivel .nivel-distintivo img {
+        height: 150px;
+    }
+
+    .mathlabor-pagina-nivel .nivel-apresentacao h2 {
+        font-size: 24px;
+    }
+}
+.coursebox .content .courseimage img {
+    max-width: 100px;
+    max-height: 100px;
+}
+/* ==========================================
+   MATHLABOR - GRADE DE CARDS DOS CURSOS
+   Tema Boost
+   Níveis 01 a 10 - Categorias ID 11 a 20
+   ========================================== */
+
+@for $id from 11 through 20 {
+
+    body#page-course-index-category
+    .category-browse-#{$id} {
+
+        /* 01 - Grade de cursos */
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        align-items: stretch;
+        max-width: 1100px;
+        margin: 10px auto 25px !important;
+
+        /* 02 - Card individual */
+        > .coursebox {
+            display: flex !important;
+            flex-direction: column;
+            width: 100%;
+            min-width: 0;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: #ffffff;
+            border: 1px solid #e0e4e8;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.25s ease,
+                        box-shadow 0.25s ease;
+
+            /* 03 - Interação com o mouse */
+            &:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 8px 18px rgba(0,0,0,0.13);
+            }
+
+            /* 04 - Área do título */
+            > .info {
+                padding: 15px 16px 8px;
+                width: 100%;
+
+                .coursename,
+                .coursename a {
+                    font-size: 18px !important;
+                    font-weight: 600 !important;
+                    line-height: 1.3;
+                    margin: 0;
+                }
+            }
+
+            /* 05 - Conteúdo do card */
+            > .content {
+                width: 100%;
+                padding: 0 !important;
+
+                > .d-flex {
+                    flex-direction: column !important;
+                }
+
+                /* 06 - Imagem do curso */
+                .courseimage {
+                    width: 100% !important;
+                    float: none !important;
+                    margin: 0 !important;
+                    padding: 0 !important;
+
+                    img {
+                        display: block;
+                        width: 100% !important;
+                        height: auto !important;
+                        max-width: none !important;
+                        max-height: none !important;
+                        aspect-ratio: 2 / 1;
+                        object-fit: cover;
+                    }
+                }
+
+                /* 07 - Área de descrição */
+                .flex-grow-1 {
+                    padding: 14px 16px;
+                    font-size: 14px;
+                    line-height: 1.5;
+                }
+            }
+
+            /* 08 - Sumário do curso */
+            .summary {
+                font-size: 15px;
+                line-height: 1.5;
+
+                p:last-child {
+                    margin-bottom: 0;
+                }
+            }
+
+            /* 09 - Ocultar nome do professor */
+            .teachers {
+                display: none !important;
+            }
+        }
+
+        /* 10 - Responsividade: tablets */
+        @media (max-width: 991px) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        /* 11 - Responsividade: celulares */
+        @media (max-width: 767px) {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+/* FIM - GRADE DE CARDS DO MATHLABOR */
+/* ==========================================
+   KNOWLABOR - APRESENTAÇÃO INTERNA DOS CURSOS
+   Tema Boost
+   ========================================== */
+
+.knowlabor-curso {
+
+    width: 100%;
+    margin: 0 auto;
+
+    /* 01 - Banner institucional */
+    .knowlabor-curso-banner {
+        margin: 0 auto 20px;
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+    }
+
+    /* 02 - Apresentação pedagógica */
+    .knowlabor-curso-apresentacao {
+
+        h4 {
+            color: #123e59;
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+    }
+
+    /* 03 - Metodologia */
+    .knowlabor-curso-metodologia {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        padding: 20px 0;
+        border-top: 1px solid #dce1e5;
+        border-bottom: 1px solid #dce1e5;
+    }
+
+    /* Etapas de aprendizagem */
+    .knowlabor-curso-etapa {
+        text-align: center;
+        padding: 8px;
+
+        h5 {
+            color: #123e59;
+            font-size: 18px;
+            font-weight: 600;
+            margin: 8px 0 4px;
+        }
+
+        p {
+            font-size: 14px;
+            margin: 0;
+        }
+    }
+
+    /* Ícones */
+    .knowlabor-curso-icone {
+        display: block;
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    /* 04 - Identificação */
+    .knowlabor-curso-identificacao {
+        text-align: center;
+        color: #64727d;
+        font-size: 14px;
+        padding: 14px 0 4px;
+    }
+
+    /* Responsividade */
+    @media (max-width: 576px) {
+
+        .knowlabor-curso-metodologia {
+            gap: 6px;
+        }
+
+        .knowlabor-curso-etapa {
+            padding: 4px;
+
+            h5 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 12px;
+            }
+        }
+
+        .knowlabor-curso-icone {
+            font-size: 26px;
+        }
+    }
+}
+
+/* FIM - APRESENTAÇÃO INTERNA DOS CURSOS */
+
+
+/* ==========================================
+   KNOWLABOR - ETAPAS DE APRENDIZAGEM
+   Tema Boost - Revisão 01
+   Curso-piloto - ID 3
+   01 - Grade responsiva
+   ========================================== */
+
+body#page-course-view-topics.course-3:not(.editing) {
+
+    [data-for="course_sectionlist"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    @media (max-width: 767px) {
+        [data-for="course_sectionlist"] {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 18px;
+        }
+    }
+}
+
+/* FIM - GRADE RESPONSIVA DAS ETAPAS */
+
+
+/* ==========================================
+   KNOWLABOR - ETAPAS DE APRENDIZAGEM
+   02 - Identidade cromática
+   Curso-piloto - ID 3
+   ========================================== */
+
+body#page-course-view-topics.course-3:not(.editing) {
+
+    /* Descoberta - Terra */
+
+    #section-1 {
+        --etapa-cor: #98632D;
+        --etapa-fundo: #F4ECE0;
+
+        .section-item::before {
+            content: "🌱";
+        }
+    }
+
+    /* Construção - Floresta */
+
+    #section-2 {
+        --etapa-cor: #246044;
+        --etapa-fundo: #E6F0E9;
+
+        .section-item::before {
+            content: "🌳";
+        }
+    }
+
+    /* Expansão - Céu */
+
+    #section-3 {
+        --etapa-cor: #245D90;
+        --etapa-fundo: #E5EDF7;
+
+        .section-item::before {
+            content: "☁️";
+        }
+    }
+
+    /* Conquista - Lilás institucional */
+
+    #section-4 {
+        --etapa-cor: #684095;
+        --etapa-fundo: #EEE6F5;
+
+        .section-item::before {
+            content: "🏆";
+        }
+    }
+
+    /* Aplicação da identidade visual */
+
+    .section-summary .section-item::before {
+        background: var(--etapa-fundo, #F4F5F7);
+        color: var(--etapa-cor, #123B5D);
+        font-family: inherit;
+        font-size: 48px;
+        letter-spacing: 0;
+        min-height: 100px;
+    }
+
+    .section-summary .sectionname a {
+        color: var(--etapa-cor, #123B5D) !important;
+    }
+
+}
+
+/* FIM - IDENTIDADE CROMÁTICA DAS ETAPAS */
+
+
+/* ==========================================
+   KNOWLABOR - ETAPAS DE APRENDIZAGEM
+   03 - Refinamento visual
+   Curso-piloto - ID 3
+   ========================================== */
+
+body#page-course-view-topics.course-3:not(.editing) {
+
+    /* Altura da faixa central */
+
+    .section-summary .course-section-header {
+        min-height: 65px;
+        padding: 14px 16px !important;
+    }
+
+    /* Títulos das etapas */
+
+    .section-summary .sectionname {
+        font-size: 20px !important;
+        font-weight: 500 !important;
+    }
+
+    /* Descrições */
+
+    .section-summary .summarytext {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    /* Setas de navegação */
+
+    .section-summary .course-section-header a {
+        color: var(--etapa-cor, #123B5D) !important;
+    }
+
+}
+
+/* FIM - REFINAMENTO VISUAL DAS ETAPAS */
+
+
+/* ==========================================
+   KNOWLABOR - ETAPAS DE APRENDIZAGEM
+   04 - Identificação dos capítulos
+   Curso-piloto - ID 3
+   ========================================== */
+
+body#page-course-view-topics.course-3:not(.editing) {
+
+    /* Intervalos dos capítulos */
+
+    #section-1 {
+        --etapa-capitulos: "Capítulos 01 a 03";
+    }
+
+    #section-2 {
+        --etapa-capitulos: "Capítulos 04 a 06";
+    }
+
+    #section-3 {
+        --etapa-capitulos: "Capítulos 07 a 09";
+    }
+
+    #section-4 {
+        --etapa-capitulos: "Capítulos 10 a 12";
+    }
+
+    /* Ocultar contador original */
+
+    .section-summary .section-summary-activities > div {
+        display: none !important;
+    }
+
+    /* Novo identificador dos capítulos */
+
+    .section-summary .section-summary-activities::before {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        content: "\f02d";
+        color: var(--etapa-cor, #123B5D);
+        margin-right: 8px;
+    }
+
+    .section-summary .section-summary-activities::after {
+        content: var(--etapa-capitulos);
+        font-family: 'IBM Plex Sans Condensed', sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--etapa-cor, #123B5D);
+    }
+
+}
+
+/* FIM - IDENTIFICAÇÃO DOS CAPÍTULOS */
+
+
+/* ==========================================
+   KNOWLABOR - ETAPAS DE APRENDIZAGEM
+   05 - Banners institucionais
+   Curso-piloto - ID 3
+   Revisão 02
+   ========================================== */
+
+body#page-course-view-topics.course-3:not(.editing) {
+
+    /* Descoberta */
+
+    #section-1 {
+        --etapa-banner: url("https://moodle.escolaevolution.com.br/pluginfile.php/68/mod_folder/content/0/etapas/descoberta.webp");
+    }
+
+    /* Construção */
+
+    #section-2 {
+        --etapa-banner: url("https://moodle.escolaevolution.com.br/pluginfile.php/68/mod_folder/content/0/etapas/construcao.webp");
+    }
+
+    /* Expansão */
+
+    #section-3 {
+        --etapa-banner: url("https://moodle.escolaevolution.com.br/pluginfile.php/68/mod_folder/content/0/etapas/expansao.webp");
+    }
+
+    /* Conquista */
+
+    #section-4 {
+        --etapa-banner: url("https://moodle.escolaevolution.com.br/pluginfile.php/68/mod_folder/content/0/etapas/conquista.webp");
+    }
+
+    /* Configuração comum dos banners */
+
+    .section-summary .section-item::before {
+
+        content: "";
+
+        background-image: var(--etapa-banner);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        aspect-ratio: 10 / 3;
+        min-height: 0;
+        width: 100%;
+    }
+
+}
+
+/* FIM - BANNERS INSTITUCIONAIS */
+
+
+/* ==========================================
+   KNOWLABOR - ETAPAS DE APRENDIZAGEM
+   06 - Refinamento visual dos cards
+   Revisão 01
+   ========================================== */
+
+body#page-course-view-topics.course-3:not(.editing) {
+
+    /* Espaçamento entre os cards */
+
+    [data-for="course_sectionlist"] {
+        column-gap: 48px !important;
+        row-gap: 48px !important;
+    }
+
+    /* Remover emojis sobrepostos aos banners */
+
+    #section-1 .section-item::before,
+    #section-2 .section-item::before,
+    #section-3 .section-item::before,
+    #section-4 .section-item::before {
+        content: "" !important;
+    }
+
+    /* Responsividade para celulares */
+
+    @media (max-width: 767px) {
+
+        [data-for="course_sectionlist"] {
+            gap: 20px !important;
+        }
+
+    }
+
+}
+
+/* FIM - REFINAMENTO VISUAL DOS CARDS */
+
+
+/* ==========================================
+   KNOWLABOR - CAPÍTULOS DE APRENDIZAGEM
+   07 - Apresentação interna das etapas
+   Curso-piloto - ID 3
+   Revisão 01
+   ========================================== */
+
+body.course-3:not(.editing) {
+
+    /* Identidade cromática da Descoberta */
+
+    #section-1 .delegated-section {
+
+        --capitulo-cor: #98632D;
+        --capitulo-fundo: #F4ECE0;
+
+        margin-bottom: 24px !important;
+
+        > .section-item {
+            border: 1px solid #e5ded4;
+            border-left: 5px solid var(--capitulo-cor);
+            border-radius: 12px;
+            background: #ffffff;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .course-section-header {
+            padding: 18px !important;
+        }
+
+        .sectionname a {
+            color: var(--capitulo-cor) !important;
+            font-size: 20px !important;
+            font-weight: 500 !important;
+        }
+
+        .sectionname::before {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 90px;
+            min-height: 48px;
+            margin-right: 16px;
+            padding: 8px;
+            background: var(--capitulo-fundo);
+            color: var(--capitulo-cor);
+            border-radius: 8px;
+            font-family: Georgia, serif;
+            font-size: 24px;
+        }
+    }
+
+  /* Símbolos matemáticos */
+
+#section-5 .sectionname::before {
+    content: "0 1 2 3";
+}
+
+#section-6 .sectionname::before {
+    content: "10ⁿ";
+}
+
+#section-7 .sectionname::before {
+    content: "+ − × ÷";
+}
+
+}
+
+/* FIM - CAPÍTULOS DE APRENDIZAGEM */
+
+/* ==========================================
+   KNOWLABOR - BOOST
+   08 - Cabeçalhos internos das etapas
+   Revisão 02 - Quatro etapas
+   ========================================== */
+
+body#page-course-view-section-topics.course-3:not(.editing) {
+
+    /* 01 - Identidade cromática das etapas */
+
+    &:has(.single-section #section-1) {
+        --etapa-cor: #98632D;
+        --etapa-fundo: #F4ECE0;
+    }
+
+    &:has(.single-section #section-2) {
+        --etapa-cor: #246044;
+        --etapa-fundo: #E6F0E9;
+    }
+
+    &:has(.single-section #section-3) {
+        --etapa-cor: #245D90;
+        --etapa-fundo: #E5EDF7;
+    }
+
+    &:has(.single-section #section-4) {
+        --etapa-cor: #684095;
+        --etapa-fundo: #EEE6F5;
+    }
+
+    /* 02 - Estrutura comum dos cabeçalhos */
+
+    &:has(.single-section > .section-list > :is(
+        #section-1,
+        #section-2,
+        #section-3,
+        #section-4
+    )) {
+
+        #page-header {
+            margin-bottom: 0 !important;
+            padding-bottom: 0 !important;
+        }
+
+        #page-header .me-auto {
+            width: 100% !important;
+            flex: 1 1 100% !important;
+        }
+
+        #page-header .page-context-header {
+            width: 100% !important;
+            box-sizing: border-box;
+            background: var(--etapa-fundo);
+            padding: 20px 24px 12px !important;
+            border-radius: 14px 14px 0 0;
+            margin-bottom: 0 !important;
+        }
+
+        /* 03 - Título da etapa */
+
+        #page-header .page-header-headings h1 {
+            color: var(--etapa-cor) !important;
+            font-size: 28px !important;
+            font-weight: 500 !important;
+        }
+
+        /* 04 - Painel da descrição */
+
+        .single-section > .section-list
+        > .course-section
+        > .section-item
+        > .content
+        > [data-for="sectioninfo"] {
+
+            background: var(--etapa-fundo);
+            padding: 12px 24px 20px !important;
+            border-radius: 0 0 14px 14px;
+            margin-top: -17px !important;
+            margin-bottom: 30px !important;
+
+            .summarytext {
+                color: var(--etapa-cor) !important;
+                font-size: 18px;
+            }
+
+            .summarytext p {
+                margin-bottom: 8px;
+            }
+
+            /* 05 - Identificação dos capítulos */
+
+            .summarytext::after {
+                content: "3 capítulos de conhecimento";
+                display: block;
+                font-size: 15px;
+                font-weight: 400;
+                color: #64605B;
+                margin-top: 8px;
+            }
+        }
+    }
+}
+
+/* FIM - CABEÇALHOS INTERNOS DAS ETAPAS */
+
+/* ==================================================
+   KNOWLABOR — CAPÍTULOS 04 A 12
+   Identidade visual das etapas
+   ================================================== */
+
+body#page-course-view-section-topics.course-3:not(.editing) {
+
+    /* ETAPA CONSTRUÇÃO */
+
+    #section-8,
+    #section-9,
+    #section-10 {
+        --capitulo-cor: #246044;
+        --capitulo-fundo: #E6F0E9;
+    }
+
+    /* ETAPA EXPANSÃO */
+
+    #section-11,
+    #section-12,
+    #section-13 {
+        --capitulo-cor: #245D90;
+        --capitulo-fundo: #E5EDF7;
+    }
+
+    /* ETAPA CONQUISTA */
+
+    #section-14,
+    #section-15,
+    #section-16 {
+        --capitulo-cor: #684095;
+        --capitulo-fundo: #EEE6F5;
+    }
+
+    /* FORMATAÇÃO DOS CAPÍTULOS */
+
+    :is(
+        #section-8,
+        #section-9,
+        #section-10,
+        #section-11,
+        #section-12,
+        #section-13,
+        #section-14,
+        #section-15,
+        #section-16
+    ).delegated-section {
+
+        margin-bottom: 24px !important;
+
+        > .section-item {
+            background: #fff;
+            border: 1px solid #dedede;
+            border-left: 5px solid var(--capitulo-cor);
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        > .section-item > .course-section-header {
+            padding: 18px !important;
+        }
+
+        .sectionname,
+        .sectionname a {
+            color: var(--capitulo-cor) !important;
+            font-size: 20px !important;
+            font-weight: 500 !important;
+        }
+
+        .sectionname::before {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            height: 48px;
+            flex: 0 0 100px;
+            box-sizing: border-box;
+            margin-right: 16px;
+            padding: 8px;
+            border-radius: 8px;
+            background: var(--capitulo-fundo);
+            color: var(--capitulo-cor);
+            font-family: Georgia, serif;
+            font-size: 24px;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+    }
+
+    /* SÍMBOLOS — CONSTRUÇÃO */
+
+    #section-8 .sectionname::before {
+        content: "= ≠ ≤ ≥";
+    }
+
+    #section-9 .sectionname::before {
+        content: "( ) [ ]";
+    }
+
+    #section-10 .sectionname::before {
+        content: "a/b";
+    }
+
+    /* SÍMBOLOS — EXPANSÃO */
+
+    #section-11 .sectionname::before {
+        content: "xⁿ";
+    }
+
+    #section-12 .sectionname::before {
+        content: "√x";
+    }
+
+    #section-13 .sectionname::before {
+        content: "%";
+    }
+
+    /* SÍMBOLOS — CONQUISTA */
+
+    #section-14 .sectionname::before {
+        content: "x y z";
+    }
+
+    #section-15 .sectionname::before {
+        content: "α β γ";
+    }
+
+    #section-16 .sectionname::before {
+        content: "2x + 3";
+    }
+}
+
+/* ==========================================
+   KNOWLABOR — METODOLOGIA DE CONHECIMENTO
+   ========================================== */
+
+.kl-metodologia {
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin: 16px 0;
+}
+
+.kl-metodologia h3 {
+    color: inherit !important;
+    font-size: 24px;
+    font-weight: 500 !important;
+    margin: 0 0 8px;
+}
+
+.kl-metodologia p {
+    color: inherit;
+    margin: 0;
+    font-size: 16px;
+}
+
+/* APRENDA */
+.kl-aprenda {
+    background-color: #EDF0F2;
+    color: #53636B;
+    border-left: 5px solid #53636B;
+}
+
+/* PRATIQUE */
+.kl-pratique {
+    background-color: #DFE8EB;
+    color: #365B66;
+    border-left: 5px solid #365B66;
+}
+
+/* CONQUISTE */
+.kl-conquiste {
+    background-color: #D0E0E5;
+    color: #173E49;
+    border-left: 5px solid #173E49;
+}
+
+/* KNOWLABOR — Refinamento dos blocos metodológicos */
+
+body:not(.editing) .activity.modtype_label:has(.kl-metodologia) .activity-item {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+
+body:not(.editing) .activity.modtype_label:has(.kl-metodologia) {
+    margin: 0 0 16px !important;
+    padding: 0 !important;
+}
+
+.kl-metodologia {
+    margin: 0 !important;
+}
+
+/* ==========================================
+   KNOWLABOR — APRESENTAÇÃO DOS CURSOS
+   ========================================== */
+
+/* Largura da página */
+#page-enrol-index #page.drawers .main-inner {
+    max-width: 1300px !important;
+    width: 100% !important;
+}
+
+/* Ocultar título superior redundante */
+#page-enrol-index #page-header h1 {
+    display: none !important;
+}
+
+/* Ocultar título repetido do curso */
+#page-enrol-index .coursebox > .info {
+    display: none !important;
+}
+
+/* Ocultar "Opções de inscrição" */
+#page-enrol-index [role="main"] > h2 {
+    display: none !important;
+}
+
+/* Reorganizar imagem e descrição */
+#page-enrol-index .coursebox .content > .d-flex {
+    flex-direction: column !important;
+    gap: 24px !important;
+}
+
+/* Contêiner da imagem */
+#page-enrol-index .coursebox .courseimage {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    float: none !important;
+}
+
+/* Imagem principal do curso */
+#page-enrol-index .coursebox .courseimage img {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    border-radius: 16px !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+}
+
+/* Descrição do curso */
+#page-enrol-index .coursebox .content .flex-grow-1 {
+    width: 100% !important;
+    padding: 16px 8px !important;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Mensagem de acesso */
+#page-enrol-index #notice {
+    text-align: center;
+    font-size: 18px;
+    padding: 24px !important;
+    background-color: #eef3f7;
+    border-radius: 12px;
+}
+
+/* Botão Continuar */
+#page-enrol-index .continuebutton .btn {
+    min-width: 200px;
+    padding: 12px 24px;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+    #page-enrol-index .coursebox .courseimage img {
+        border-radius: 10px !important;
+    }
+
+    #page-enrol-index .coursebox .content .flex-grow-1 {
+        font-size: 16px;
+        padding: 8px 0 !important;
+    }
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 01 - APRESENTACAO E REQUISITOS
+   ================================================== */
+
+/* Descricao da licao */
+
+#page-mod-lesson-view .activity-description {
+    background: #eaf1f7;
+    border: none;
+    border-left: 4px solid #7298b5;
+    border-radius: 10px;
+    padding: 18px 24px;
+    margin: 15px 0;
+    color: #344e60;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Paragrafos da descricao */
+
+#page-mod-lesson-view .activity-description p {
+    margin-bottom: 8px;
+}
+
+#page-mod-lesson-view .activity-description p:last-child {
+    margin-bottom: 0;
+}
+
+/* Quadro de requisitos */
+
+#page-mod-lesson-view .completion-info {
+    background: #f0f3f5;
+    border: 1px solid #dce3e8;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin: 12px 0 28px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Titulo dos requisitos */
+
+#page-mod-lesson-view .automatic-completion-title {
+    color: #52697b;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+#page-mod-lesson-view .automatic-completion-title strong {
+    font-weight: 600 !important;
+}
+
+/* Lista de requisitos */
+
+#page-mod-lesson-view .activity-completion-list {
+    margin-bottom: 0;
+    padding-top: 4px;
+}
+
+#page-mod-lesson-view .activity-completion-list li {
+    margin-bottom: 3px;
+}
+
+/* Separacao da area pedagogica */
+
+#page-mod-lesson-view .activity-header {
+    margin-bottom: 30px;
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 02 - TENTATIVAS, PONTUACAO E PROGRESSO
+   ================================================== */
+
+/* Titulo da tentativa */
+
+#page-mod-lesson-view [role="main"] > h2:has(+ .ongoing) {
+    background: #e4edf5;
+    color: #286396;
+    font-size: 19px !important;
+    font-weight: 500 !important;
+    padding: 14px 20px 4px;
+    margin: 0;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Pontuacao corrente */
+
+#page-mod-lesson-view .ongoing {
+    background: #e4edf5;
+    color: #52697b;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left !important;
+    padding: 4px 20px 14px !important;
+    margin: 0 0 28px;
+    border-radius: 0 0 10px 10px;
+}
+
+/* Area da barra de progresso */
+
+#page-mod-lesson-view .progress_bar {
+    background: #edf2f6;
+    border-radius: 10px;
+    padding: 16px 20px !important;
+    margin-top: 24px;
+}
+
+/* Barra de progresso */
+
+#page-mod-lesson-view .progress_bar .progress {
+    background: #dce5ed;
+    height: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#page-mod-lesson-view .progress_bar .progress-bar {
+    background: #6498bd;
+    border-radius: 10px;
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 03 - CONTEUDO PEDAGOGICO E TIPOGRAFIA
+   ================================================== */
+
+/* Cartao do conteudo pedagogico */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents {
+    background: #ffffff;
+    border: 1px solid #dce3e8;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin: 24px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+/* Tipografia do conteudo */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents .no-overflow {
+    font-family: "IBM Plex Sans Condensed", sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #34434e;
+}
+
+/* Sobrescrever a formatacao anterior do HTML */
+
+#page-mod-lesson-view #id_pageheadercontainer .no-overflow > div {
+    font-size: 20px !important;
+    line-height: 1.6 !important;
+}
+
+/* Paragrafos */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents p {
+    margin-bottom: 18px;
+}
+
+/* Identificacao da microlicao */
+
+#page-mod-lesson-view #id_pageheadercontainer .no-overflow > div > p:first-child {
+    color: #b17b3e !important;
+    font-size: 14px !important;
+    letter-spacing: 1.2px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+/* Titulo da microlicao */
+
+#page-mod-lesson-view .kl-titulo {
+    font-family: "Barlow Semi Condensed", sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 500 !important;
+    color: #286396 !important;
+    line-height: 1.2;
+    margin: 8px 0 24px;
+}
+
+/* Destaques no texto */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents strong {
+    font-weight: 600 !important;
+}
+
+/* Adaptacao para celulares */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view #id_pageheadercontainer .contents {
+        padding: 18px 16px;
+    }
+
+    #page-mod-lesson-view .kl-titulo {
+        font-size: 26px !important;
+    }
+
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 04 - ILUSTRACOES E LEGENDAS
+   ================================================== */
+
+/* Tabela de ilustracoes */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents table {
+    width: 100% !important;
+    border: none !important;
+    border-collapse: separate !important;
+    border-spacing: 10px 6px;
+    table-layout: fixed;
+    margin: 20px 0;
+}
+
+/* Celulas */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents td {
+    border: none !important;
+    padding: 0 !important;
+    background: transparent;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Imagens */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents img {
+    max-width: 100%;
+    height: auto !important;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+
+/* Legendas */
+
+#page-mod-lesson-view #id_pageheadercontainer .contents tr:last-child td {
+    font-size: 16px;
+    font-weight: 400;
+    color: #52697b;
+    line-height: 1.3;
+    padding: 6px 2px !important;
+}
+
+/* Adaptacao para celulares */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view #id_pageheadercontainer .contents table {
+        border-spacing: 4px;
+    }
+
+    #page-mod-lesson-view #id_pageheadercontainer .contents img {
+        border-radius: 6px;
+    }
+
+    #page-mod-lesson-view #id_pageheadercontainer .contents tr:last-child td {
+        font-size: 13px;
+    }
+
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 05 - QUESTOES E ALTERNATIVAS
+   ================================================== */
+
+/* Area das alternativas */
+
+#page-mod-lesson-view .answeroption {
+    background: #fcf5e9;
+    padding: 6px 20px;
+    margin: 0;
+}
+
+/* Remover deslocamento lateral do Moodle */
+
+#page-mod-lesson-view .answeroption .col-md-3 {
+    display: none;
+}
+
+#page-mod-lesson-view .answeroption .col-md-9 {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+}
+
+/* Linha da alternativa */
+
+#page-mod-lesson-view .answeroption .fitem {
+    margin: 0 !important;
+}
+
+/* Container da resposta */
+
+#page-mod-lesson-view .answeroption .form-check {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+/* Cartao individual da alternativa */
+
+#page-mod-lesson-view .answeroption .form-check-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 15px 18px;
+    background: #ffffff;
+    border: 1px solid #e2d9ca;
+    border-radius: 9px;
+    font-size: 19px;
+    line-height: 1.5;
+    color: #51483e;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+/* Passagem do mouse */
+
+#page-mod-lesson-view .answeroption .form-check-label:hover {
+    background: #faf0df;
+    border-color: #c9a875;
+}
+
+/* Alternativa selecionada */
+
+#page-mod-lesson-view .answeroption .form-check-label:has(input:checked) {
+    background: #f5e5cc;
+    border-color: #b17b3e;
+}
+
+/* Botao de selecao */
+
+#page-mod-lesson-view .answeroption input[type="radio"] {
+    position: static;
+    float: none;
+    width: 19px;
+    height: 19px;
+    margin: 0 !important;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+/* Cor da selecao */
+
+#page-mod-lesson-view .answeroption input[type="radio"]:checked {
+    background-color: #b17b3e;
+    border-color: #b17b3e;
+}
+
+/* Texto das alternativas */
+
+#page-mod-lesson-view .answeroption .form-check-label p {
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+/* Navegacao pelo teclado */
+
+#page-mod-lesson-view .answeroption .form-check-label:focus-within {
+    outline: 2px solid #286396;
+    outline-offset: 2px;
+}
+
+/* Adaptacao para celulares */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view .answeroption {
+        padding: 5px 12px;
+    }
+
+    #page-mod-lesson-view .answeroption .form-check-label {
+        font-size: 18px;
+        padding: 12px 14px;
+        gap: 10px;
+    }
+
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 05B - INTEGRACAO DA AREA DE AVALIACAO
+   ================================================== */
+
+/* Ajuste do cartao pedagogico quando houver questao */
+
+#page-mod-lesson-view
+#id_pageheadercontainer .contents:has(.kl-questao) {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-radius: 14px 14px 0 0;
+    overflow: hidden;
+}
+
+/* Quadro do enunciado */
+
+#page-mod-lesson-view .kl-questao {
+    background: #fcf5e9;
+    border-top: 1px solid #e8d8bd;
+    padding: 24px 20px 16px;
+    margin: 28px -32px 0;
+}
+
+/* Titulo da avaliacao */
+
+#page-mod-lesson-view .kl-questao h3 {
+    font-family: "Barlow Semi Condensed", sans-serif !important;
+    font-size: 26px !important;
+    font-weight: 500 !important;
+    color: #98652d !important;
+    margin: 0 0 6px;
+}
+
+/* Orientacao ao estudante */
+
+#page-mod-lesson-view .kl-questao .kl-orientacao {
+    font-size: 16px;
+    color: #826e55;
+    font-weight: 400;
+    margin: 0 0 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e8d8bd;
+}
+
+/* Enunciado */
+
+#page-mod-lesson-view .kl-questao .kl-enunciado {
+    font-size: 20px;
+    font-weight: 500;
+    color: #51483e;
+    line-height: 1.5;
+    margin: 0 !important;
+}
+
+/* Continuidade visual das alternativas */
+
+#page-mod-lesson-view
+#id_pageheadercontainer:has(.kl-questao) .answeroption {
+    border-left: 1px solid #e8d8bd;
+    border-right: 1px solid #e8d8bd;
+}
+
+/* Adaptacao para celulares */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view .kl-questao {
+        margin-left: -16px;
+        margin-right: -16px;
+        padding: 20px 12px 14px;
+    }
+
+    #page-mod-lesson-view .kl-questao h3 {
+        font-size: 23px !important;
+    }
+
+    #page-mod-lesson-view .kl-questao .kl-enunciado {
+        font-size: 18px;
+    }
+
+}
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 05C - CORRECAO DO ALINHAMENTO
+   ================================================== */
+
+/* Corrigir o quadro da questao */
+
+#page-mod-lesson-view .kl-questao {
+    margin: 28px 0 0 !important;
+    padding: 24px 20px 18px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #e8d8bd;
+    border-radius: 10px;
+    overflow-wrap: break-word;
+}
+
+/* Ajustar o espaco inferior do cartao */
+
+#page-mod-lesson-view
+#id_pageheadercontainer .contents:has(.kl-questao) {
+    padding-bottom: 20px;
+}
+
+/* Ajustar a orientacao */
+
+#page-mod-lesson-view .kl-orientacao {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Adaptacao para celulares */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view .kl-questao {
+        margin: 20px 0 0 !important;
+        padding: 16px 12px;
+    }
+
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 05D - ACABAMENTO DA AVALIACAO
+   ================================================== */
+
+/* Eliminar o espaco abaixo do enunciado */
+
+#page-mod-lesson-view
+#id_pageheadercontainer .contents:has(.kl-questao) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+    border-bottom: none;
+    border-radius: 14px 14px 0 0;
+    box-shadow: none;
+}
+
+/* Ajustar o quadro do enunciado */
+
+#page-mod-lesson-view .kl-questao {
+    margin-bottom: 0 !important;
+    border-bottom: none;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Eliminar espacos residuais do HTML */
+
+#page-mod-lesson-view
+#id_pageheadercontainer .no-overflow > div:has(.kl-questao) > p:last-child:empty {
+    display: none;
+}
+
+/* Alinhar as alternativas com o enunciado */
+
+#page-mod-lesson-view
+#id_pageheadercontainer:has(.kl-questao) .answeroption {
+    margin: 0 32px !important;
+    padding: 6px 20px;
+    background: #fcf5e9;
+    border-left: 1px solid #e8d8bd;
+    border-right: 1px solid #e8d8bd;
+}
+
+/* Container do botao Enviar */
+
+#page-mod-lesson-view
+form.mform:has(.kl-questao) #fitem_id_submitbutton {
+    background: #fcf5e9;
+    border: 1px solid #e8d8bd;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    padding: 18px 20px 22px;
+    margin: 0 32px 28px !important;
+}
+
+/* Remover coluna vazia */
+
+#page-mod-lesson-view
+form.mform:has(.kl-questao)
+#fitem_id_submitbutton > .col-md-3 {
+    display: none;
+}
+
+/* Alinhar o botao a direita */
+
+#page-mod-lesson-view
+form.mform:has(.kl-questao)
+#fitem_id_submitbutton > .col-md-9 {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    justify-content: flex-end;
+    padding: 0;
+}
+
+/* Aparencia do botao Enviar */
+
+#page-mod-lesson-view
+form.mform:has(.kl-questao) #id_submitbutton {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    background: #286396;
+    border: 1px solid #286396;
+    border-radius: 8px;
+    padding: 10px 32px;
+    min-width: 140px;
+    color: #ffffff;
+    transition: background 0.2s;
+}
+
+/* Passagem do mouse */
+
+#page-mod-lesson-view
+form.mform:has(.kl-questao) #id_submitbutton:hover {
+    background: #194c76;
+    border-color: #194c76;
+}
+
+/* Adaptacao para celulares */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view
+    #id_pageheadercontainer:has(.kl-questao) .answeroption {
+        margin-left: 16px !important;
+        margin-right: 16px !important;
+        padding: 5px 12px;
+    }
+
+    #page-mod-lesson-view
+    form.mform:has(.kl-questao) #fitem_id_submitbutton {
+        margin-left: 16px !important;
+        margin-right: 16px !important;
+        padding: 14px 12px;
+    }
+
+    #page-mod-lesson-view
+    form.mform:has(.kl-questao) #id_submitbutton {
+        width: 100%;
+    }
+
+}
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 05E - AJUSTES FINOS DE CONTINUIDADE
+   ================================================== */
+
+/* Eliminar espaco inferior do conteudo */
+
+#page-mod-lesson-view
+#id_pageheadercontainer .contents:has(.kl-questao) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Eliminar espacos residuais dos containers */
+
+#page-mod-lesson-view
+#id_pageheadercontainer .contents:has(.kl-questao)
+.no-overflow {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#page-mod-lesson-view
+#id_pageheadercontainer .contents:has(.kl-questao)
+.no-overflow > div {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Eliminar espaco inferior do fieldset */
+
+#page-mod-lesson-view
+fieldset#id_pageheader:has(.kl-questao) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Eliminar espaco antes do botao */
+
+#page-mod-lesson-view
+form.mform:has(.kl-questao) #fitem_id_submitbutton {
+    margin-top: 0 !important;
+    padding-top: 14px;
+}
+
+/* Eliminar borda inferior das alternativas */
+
+#page-mod-lesson-view
+#id_pageheadercontainer:has(.kl-questao) .answeroption {
+    border-bottom: none !important;
+}
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 06A - ALINHAMENTO DA PAGINA DE FEEDBACK
+   ================================================== */
+
+/* Centralizar a area principal da microlicao */
+
+#page-mod-lesson-view #region-main {
+    width: 100%;
+    max-width: 1100px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+}
+
+/* Uniformizar a largura do conteudo */
+
+#page-mod-lesson-view #region-main [role="main"] {
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+}
+
+/* Adaptacao para dispositivos moveis */
+
+@media (max-width: 767px) {
+
+    #page-mod-lesson-view #region-main {
+        max-width: 100% !important;
+    }
+
+}
+
+/* ==================================================
+   KNOWLABOR - TEMPLATE MICROLICOES V1.0
+   BLOCO 06B - UNIFORMIZACAO DAS LARGURAS
+   ================================================== */
+
+/* Descricao e requisitos de conclusao */
+
+#page-mod-lesson-view #region-main .activity-header,
+#page-mod-lesson-view #region-main .activity-information,
+#page-mod-lesson-view #region-main .activity-details,
+#page-mod-lesson-view #region-main #intro,
+#page-mod-lesson-view #region-main .completion-info,
+#page-mod-lesson-view #region-main .automatic-completion-conditions {
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+}
+
+/* Tipografia geral da microlicao */
+
+#page-mod-lesson-view #region-main [role="main"] {
+    font-family: "IBM Plex Sans Condensed", sans-serif !important;
+    font-size: 19px !important;
+    line-height: 1.6;
+    color: #34434e;
+}
+
+
+/* ==================================================
+   KNOWLABOR - Alinhamento do cabeçalho das lições
+   ================================================== */
+
+#page-mod-lesson-view #page-header {
+    width: 100%;
+    max-width: 1100px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+   padding-left: 15px !important;
+   padding-right: 15px !important;
+    box-sizing: border-box;
+}
+
+/* ==================================================
+   KNOWLABOR - Centralização das lições
+   com o menu lateral aberto
+   ================================================== */
+
+@media (min-width: 992px) {
+
+    #page-mod-lesson-view
+    #page.drawers.show-drawer-left {
+
+        padding-left: 3rem !important;
+        padding-right: 3rem !important;
+
+    }
+
+}
